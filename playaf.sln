@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "playaf", "playaf.csproj", "{E2145DBA-9AD1-07FC-7FB4-2D1CC84CE64E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2145DBA-9AD1-07FC-7FB4-2D1CC84CE64E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2145DBA-9AD1-07FC-7FB4-2D1CC84CE64E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2145DBA-9AD1-07FC-7FB4-2D1CC84CE64E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2145DBA-9AD1-07FC-7FB4-2D1CC84CE64E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DE0CDFD-7BB9-4225-B3F3-B6CA9AE23250}
+	EndGlobalSection
+EndGlobal
