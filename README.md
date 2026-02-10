@@ -65,4 +65,4 @@ dotnet publish -c Release -r win-x64
 
 ## License
 
-MIT
+[Unlicense](LICENSE) — public domain
